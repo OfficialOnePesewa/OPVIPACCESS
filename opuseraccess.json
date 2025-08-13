@@ -1,0 +1,36 @@
+{
+  "loginTitle": "🔐 OP VIP ACCESS 🔐",
+  "loginDescription": "Login to unlock your exclusive VIP features.",
+  "loginButtonText": "Login",
+  "contactButtonText": "Contact",
+  "expiredTitle": "Subscription Expired",
+  "expiredDescription": "Your access expired on %s. Please renew to continue.",
+  "renewButtonText": "Renew Now",
+  "renewUrl": "https://wa.me/233544482494",
+  "telegramUrl": "https://wa.me/233544482494",
+  "whatsappUrl": "https://wa.me/233544482494",
+  "instagramUrl": "https://wa.me/233544482494",
+  "users": [
+    {
+      "username": "Official",
+      "password": "Pesewa",
+      "expiryDate": "2025-12-12",
+      "deviceId": "0c957e8f6e3dad19",
+      "appId": "com.expire.dialog.dev"
+    },
+    {
+      "username": "#",
+      "password": "#",
+      "expiryDate": "#",
+      "deviceId": "#",
+      "appId": "#"
+    }, 
+     {
+      "username": "#",
+      "password": "#",
+      "expiryDate": "#",
+      "deviceId": "#",
+      "appId": "#"
+   }
+  ]
+}
